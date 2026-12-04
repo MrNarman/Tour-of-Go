@@ -1,5 +1,7 @@
 package practice
 
+import "fmt"
+
 func HelloWorld() {
 	/*fmt.Println("Hello world")
 
@@ -62,5 +64,103 @@ func HelloWorld() {
 	fmt.Print(len(array3)) */
 
 	//trial push after configuring git on vs code
+	/*
+		var myTrialArray = [...]int{9, 8, 7, 6, 5, 4, 3, 2, 1}
 
+		firstSlice := []int{1, 2, 3, 4}
+		fmt.Print(firstSlice)
+		firstSlice[0] = 34
+		fmt.Print(firstSlice)
+
+		//slice from an array
+		myArraySlice := myTrialArray[2:4]
+
+		fmt.Print("\nArrary from slice: ", myArraySlice)
+		fmt.Println()
+		fmt.Printf("len slice: %d", len(myArraySlice))
+		fmt.Println()
+		fmt.Printf("Capacity slice: %d", cap(myArraySlice))
+		fmt.Print("===============================================================\n")
+
+		sliceUsingMake := make([]int, 5)
+		fmt.Print("Slice  using make: ", sliceUsingMake)
+		fmt.Print("===============================================================\n\n")
+		secondSlice := []int{21, 22, 23}
+		secondSlice = append(secondSlice, 24, 25)
+
+		fmt.Print(secondSlice)
+		fmt.Println()
+		thirdSlice := []int{33, 34, 35}
+		fourthSlice := append(secondSlice, thirdSlice...)
+
+		fmt.Print("4th slice: ", fourthSlice)
+
+		fmt.Println("====================================================")
+		numbers := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+
+		neededNumbers := numbers[:len(numbers)-10]
+		numbersCopy := make([]int, len(neededNumbers))
+
+		//copy(destination, source)
+		copy(numbersCopy, neededNumbers)
+
+		fmt.Printf("numbers copy: %v", numbersCopy)
+
+		fmt.Println() */
+
+	day1 := 9
+
+	switch day1 {
+	case 1:
+		fmt.Print("Monday")
+	case 2:
+		fmt.Print("Tuesday")
+	case 3:
+		fmt.Print("Wednesday")
+	case 4:
+		fmt.Print("Thursday")
+	case 5:
+		fmt.Print("Friday")
+	case 6:
+		fmt.Print("Satuday")
+	case 7:
+		fmt.Print("Sunday")
+	default:
+		fmt.Print("Not a day of the week")
+	}
+
+	fmt.Println()
+
+	day := 7
+
+	switch day {
+	case 1, 3, 5:
+		fmt.Println("Odd weekday")
+	case 2, 4:
+		fmt.Println("Even weekday")
+	case 6, 7:
+		fmt.Println("Weekend")
+	default:
+		fmt.Println("Invalid day of day number")
+	}
+
+	numberArray := [...]int{111, 222, 333}
+
+	for _, element := range numberArray {
+		fmt.Printf("%v\n", element)
+	}
+
+	fmt.Println()
+
+	fmt.Println(myFunction(3, "hello"))
+	_, b := myFunction(4, "Big")
+	fmt.Println(b)
+}
+
+func myFunction(x int, y string) (result int, txt1 string) {
+
+	result = x + x
+	txt1 = y + " world"
+
+	return
 }
