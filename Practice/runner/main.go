@@ -15,7 +15,8 @@ func main() {
 	// fmt.Scan(&numberToFactor)
 	// fmt.Print(factorial(numberToFactor))
 
-	practice.StructureTrial()
+	// practice.StructureTrial()
+	practice.MapsTrial()
 
 }
 
