@@ -32,4 +32,14 @@ func StructureTrial() {
 	fmt.Println()
 
 	fmt.Printf("%v earns a salary of %v at just %v years old. That's impressive as a %v.  \n", person1.name, person1.salary, person1.age, person1.job)
+	fmt.Println()
+
+	printPerson(person1)
+}
+
+func printPerson(individual Person) {
+	fmt.Println("Name: ", individual.name)
+	fmt.Println("Age: ", individual.age)
+	fmt.Println("Job: ", individual.job)
+	fmt.Println("Salary: ", individual.salary)
 }
