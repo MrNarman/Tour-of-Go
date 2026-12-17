@@ -18,6 +18,10 @@ func main() {
 	// practice.StructureTrial()
 	practice.MapsTrial()
 
+	person1 := practice.Individual{Name: "James", Age: 23}
+
+	person1.DisplayDetails()
+
 }
 
 // func factorial(factorialNumber int) int {
