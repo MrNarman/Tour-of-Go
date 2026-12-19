@@ -1,9 +1,11 @@
 package main
 
 import (
-	// "fmt"
+	"fmt"
 	"practice"
 )
+
+// "fmt"
 
 func main() {
 	// S
@@ -16,11 +18,20 @@ func main() {
 	// fmt.Print(factorial(numberToFactor))
 
 	// practice.StructureTrial()
-	practice.MapsTrial()
+	// practice.MapsTrial()
 
-	person1 := practice.Individual{Name: "James", Age: 23}
+	// person1 := practice.Individual{Name: "James", Age: 23}
 
-	person1.DisplayDetails()
+	// person1.DisplayDetails()
+
+	myRectangle := practice.Rectangle{Width: 5, Height: 4}
+	myCircle := practice.Circle{Radius: 3}
+
+	fmt.Printf("Area of a rectangle: %v\n", practice.CalculateArea(myRectangle))
+	fmt.Printf("Area of a circle: %v\n", practice.CalculateArea(myCircle))
+	fmt.Println()
+	fmt.Printf("Perimeter of a rectangle: %v\n", practice.CalculatePerimeter(myRectangle))
+	fmt.Printf("Perimeter of a circle: %v\n", practice.CalculatePerimeter(myCircle))
 
 }
 
